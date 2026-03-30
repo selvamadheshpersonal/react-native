@@ -1,0 +1,40 @@
+React Native Notes
+Install Android studio
+
+https://developer.android.com/studio
+Open Android Studio
+More Actions -> Select Virtual Device Manager
+Medium Phone 
+
+Run the project:
+ cd rn-starter
+ npm install --legacy-peer-deps
+ npx expo start --android
+ npx expo start --android
+ After issue
+ npm install expo@~53.0.27 react-native@0.79.6
+ 
+ 
+ npx react-native bundle --entry-file index.js --platform android --dev false --bundle-output bundle.js --sourcemap-output bundle.map
+ npx source-map-explorer bundle.js bundle.map
+ 
+ npx expo export --platform android
+ npx expo start --android
+
+
+
+
+
+import React from '' -> It means we are importing entire library
+import { Text, Stylesheet} from 'react-native' means we are importing only specific components mentioned
+
+Stack Navigator decides which component to display at the moment
+
+Babel converts jsx to javascript
+
+Stylesheet.create helps to detect any error
+
+
+<Text>
+<View>
+<FlatList>
