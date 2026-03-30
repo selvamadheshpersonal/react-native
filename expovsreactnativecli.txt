@@ -1,0 +1,44 @@
+Expo vs React Native CLI
+
+We can create and maintain react native project in 2 ways
+
+	1. React Native CLI
+	2. Expo
+	
+  React Native CLI we have more control and we can do more granular config and performance improvements
+  Expo its the wrapper of react native cli it offers faster development but we have less control on granular things
+  
+Installation of react native:
+	https://reactnative.dev/
+	
+	Install chocolatey
+	https://chocolatey.org/install#individual
+	 Run
+		Get-ExecutionPolicy
+		PS C:\WINDOWS\system32> Get-ExecutionPolicy
+			Bypass
+		PS C:\WINDOWS\system32>
+		
+		Install pixel 4a vdm
+		C:\Users\muges\AppData\Local\Android\Sdk\platform-tools
+	To create project
+		npx @react-native-community/cli init ProjectName
+		npx @react-native-community/cli init AwesomeProject
+		npx react-native run-android
+		
+	To clear cache
+		icacls clean-all-windows.bat /grant Everyone:F
+		clean-all-windows.bat
+		
+Vscode Editor
+	Eslint
+	Prettier
+		File -> Preferences -> Setting -> Eslint
+		
+	  npm install eslint-plugin-prettier@latest --save-dev
+		
+	Eslint config later
+	
+To create new react native project
+		npx @react-native-community/cli init HWApp2
+		npx react-native run-android
